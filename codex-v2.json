@@ -1,0 +1,15 @@
+{
+  "client_id": "https://krugolek.github.io/elevencreative-client/codex-v2.json",
+  "client_name": "KRUGOLEK Media Codex",
+  "redirect_uris": [
+    "http://127.0.0.1:49173/callback/FaaRak_S9l5J"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ]
+}
